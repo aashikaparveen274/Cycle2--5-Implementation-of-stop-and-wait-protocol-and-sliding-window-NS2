@@ -1,3 +1,5 @@
+# Name: Aashika Parveen M R
+# Reg.No: 212223060002
 # Cycle2- 5 -Implementation of stop and wait protocol -NS2-
 ## IMPLEMENTATION OF STOP AND WAIT PROTOCOL
 # AIM:
@@ -69,21 +71,7 @@
  
 # OUTPUT:
 
-
-
-
-
-## MARK ALLOCATION	TOTAL MARKS	MARKS OBTAINED
-## PERFORMANCE	20	
-## OBSERVATION	20	
-## RECORD	20	
-## OUTPUT	20	
-## VIVA	20	
-## TOTAL	100	
-
-
-
-
+<img width="1007" height="592" alt="Screenshot 2026-12-10 213729" src="https://github.com/user-attachments/assets/70afa827-3703-45b3-b5f4-237d84fb581f" />
 
 ## RESULT:
 ## Thus the Stop and Wait protocol is implemented using NS2 and the output is verified successfully.
